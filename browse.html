@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shop all — Panopie</title>
+<meta name="description" content="Browse new and pre-owned clothing, shoes and bags from reviewed independent stores. Filter by category and condition, or sort by price.">
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Gloock&family=Pinyon+Script&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="browse.html">
+<header class="site-header" id="site-header"></header>
+<main id="main">
+<div class="wrap"><div class="page-head"><div id="crumbs"></div><h1 id="title">Shop all</h1></div>
+<div class="filters" role="group" aria-label="Filters"><div id="cats"></div>
+<label>Condition <select id="cond"><option value="">All</option><option>New</option><option value="Pre-owned">Pre-owned</option></select></label>
+<label>Sort <select id="sort"><option value="">Featured</option><option value="asc">Price: low to high</option><option value="desc">Price: high to low</option></select></label></div>
+<div class="status-row"><p class="count" id="count" role="status" aria-live="polite"></p><button class="link chip" id="clear" hidden style="min-height:44px;border:0;text-decoration:underline;padding:0">Clear filters</button></div>
+<div class="grid" id="grid"></div>
+<div class="empty" id="empty" hidden><h2 id="empty-h">Nothing matches</h2><p id="empty-p"></p><a class="btn" id="empty-a" href="browse.html">Shop all</a></div></div>
+</main>
+<div id="site-footer"></div>
+<noscript><p style="padding:24px;text-align:center">Panopie needs JavaScript to show pieces.</p></noscript>
+<script src="app.js"></script>
+<script src="js/browse.js"></script>
+</body>
+</html>
